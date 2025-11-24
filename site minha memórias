@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Minhas Memórias do 3º Ano
+Programação</title>
+<style>
+body {
+font-family: Arial, sans-serif;
+margin: 0;
+padding: 0;
+background: #f5f5f5;
+}
+header {
+background: #4a6cf7;
+color: #fff;
+text-align: center;
+padding: 40px 20px;
+}
+header h1 {
+margin: 0;
+font-size: 2.2rem;
+}
+section {
+max-width: 900px;
+margin: 20px auto;
+background: #fff;
+padding: 20px;
+border-radius: 12px;
+box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+h2 {
+color: #4a6cf7;
+margin-top: 0;
+}
+.linha-tempo-item {
+background: #eef1ff;
+padding: 15px;
+border-radius: 8px;
+margin-bottom: 10px;
+}
+footer {
+text-align: center;
+padding: 20px;
+background: #4a6cf7;
+color: #fff;
+margin-top: 40px;
+}
+</style>
+</head>
+<body>
+<header>
+<h1>Minhas Memórias do 3º Ano</h1>
+<p>Disciplina de Programação</p>
+</header>
+<section>
+<h2>Sobre mim</h2>
+<p>Escreva aqui quem você é, seu nome, turma e algo sobre você.</p>
+</section>
+
+<section>
+<h2>O que eu aprendi</h2>
+<p>Liste os principais aprendizados de programação durante o ano.</p>
+<ul>
+<li>Exemplo: Lógica de programação</li>
+<li>Exemplo: Algoritmos</li>
+<li>Exemplo: HTML/CSS</li>
+</ul>
+</section>
+
+<section>
+<h2>Minhas melhores memórias</h2>
+<div class="linha-tempo-item">Escreva lembranças marcantes das aulas.</div>
+<div class="linha-tempo-item">Coloque algum momento engraçado ou especial.</div>
+<div class="linha-tempo-item">Adicione fotos se permitido.</div>
+</section>
+
+<section>
+<h2>Mensagem para os próximos alunos</h2>
+<p>Escreva um conselho ou mensagem motivadora.</p>
+</section
+
+<footer>
+<p>Projeto: Memórias do 2º Ano
+Programação</p>
+</footer>
+</body>
+</html>
