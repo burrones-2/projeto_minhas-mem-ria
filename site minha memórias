@@ -6,7 +6,7 @@
     <title>Memórias de Programação - Isacc 2ºB</title>
     <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;700&display=swap" rel="stylesheet">
     <style>
-        /* 2. Estilos personalizados para Vermelho e Amarelo */
+        /* Estilos personalizados para Vermelho e Amarelo */
         :root {
             /* Cores de Isacc */
             --cor-principal: #FF0000; /* Vermelho vibrante */
@@ -40,16 +40,7 @@
             margin-top: 5px;
         }
 
-        /* Estilo para a foto (opcional: mantenho para quando você adicionar uma) */
-        .foto-perfil {
-            width: 150px;
-            height: 150px;
-            border-radius: 50%;
-            object-fit: cover;
-            margin-top: 15px;
-            border: 4px solid var(--cor-secundaria);
-            box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
-        }
+        /* Removido o estilo .foto-perfil, pois a seção foi removida */
 
         section {
             max-width: 900px;
@@ -112,33 +103,30 @@
 
     <section>
         <h2>🧑‍🎤 Sobre Mim</h2>
-        <div style="text-align: center;">
-            <img src="URL_DA_SUA_FOTO_AQUI.jpg" alt="Foto de Perfil" class="foto-perfil">
-        </div>
         
-        <p>Olá! Eu sou o **Isacc**, do 2ºB. Fora da sala de aula, sou um grande entusiasta da música e amo cantar!</p>
+        <p>Olá! Eu sou o <strong>Isacc</strong>, do 2ºB. Fora da sala de aula, sou um grande entusiasta da música e amo cantar!</p>
         <p>Um dos momentos mais legais que tive na escola foi ter feito o vocal em uma festa inesquecível, cantando clássicos como "Será", "Tempo Perdido", "Pelados em Santos" e "Robocop Gay".</p>
-        <p>Também dediquei parte do meu ano ao trabalho voluntário como **aluno monitor** do colégio nas tardes de segunda e quarta, ajudando a turma a crescer.</p>
+        <p>Também dediquei parte do meu ano ao trabalho voluntário como <strong>aluno monitor</strong> do colégio nas tardes de segunda e quarta, ajudando a turma a crescer.</p>
     </section>
 
     <section>
         <h2>🧠 O Que Eu Aprendi</h2>
         <p>A programação me abriu os olhos para a resolução de problemas:</p>
         <ul>
-            <li>**Utilidade Prática:** Aprendi como a programação pode ser útil nas nossas vidas para resolver problemas do dia a dia.</li>
-            <li>**HTML:** Dominando a estrutura, aprendi a programar em HTML.</li>
-            <li>**CSS:** Ganhando vida no layout, aprendi a fazer sites usando CSS, deixando-os com um visual incrível.</li>
+            <li><strong>Utilidade Prática:</strong> Aprendi como a programação pode ser útil nas nossas vidas para resolver problemas do dia a dia.</li>
+            <li><strong>HTML:</strong> Dominando a estrutura, aprendi a programar em HTML.</li>
+            <li><strong>CSS:</strong> Ganhando vida no layout, aprendi a fazer sites usando CSS, deixando-os com um visual incrível.</li>
         </ul>
     </section>
 
     <section>
         <h2>📸 Minhas Melhores Memórias</h2>
         <div class="linha-tempo-item">
-            **O Palco Inesquecível!**
+            <strong>O Palco Inesquecível!</strong>
             <p>A coisa mais marcante da minha vida até agora foi ter tido a experiência de cantar em público. Foi uma sensação de adrenalina e alegria que nunca vou esquecer!</p>
         </div>
         <div class="linha-tempo-item">
-            **Ajuda Mútua**
+            <strong>Ajuda Mútua</strong>
             <p>Os momentos como aluno monitor nas tardes de segunda e quarta me mostraram o valor de ajudar os colegas e consolidar o meu próprio aprendizado.</p>
         </div>
     </section>
@@ -146,7 +134,7 @@
     <section>
         <h2>🚀 Mensagem para os Próximos Alunos</h2>
         <blockquote style="border-left: 4px solid var(--cor-secundaria); padding-left: 15px; margin: 15px 0; font-style: italic; background-color: #f9f9f9; padding: 20px; border-radius: 8px;">
-            "A escola pode ser chata muitas vezes, mas se você souber como, ela pode ser muito mais legal do que parece. E lembre-se, **aproveite!** Uma hora vai fazer falta."
+            "A escola pode ser chata muitas vezes, mas se você souber como, ela pode ser muito mais legal do que parece. E lembre-se, <strong>aproveite!</strong> Uma hora vai fazer falta."
         </blockquote>
     </section>
 
